@@ -1,10 +1,10 @@
 # Interface_Games2
-Projeto de desenvolvimento de interface para um jogo de vestir personagens 3D, desenvolvido para a disciplina Interfaces II do curso de Jogos Digitais.
+Projeto de desenvolvimento de interface para um jogo de vestir personagens 2D, desenvolvido para a disciplina Interfaces II do curso de Jogos Digitais.
 
 
 **Informações gerais**
 
-Nome do jogo: (Ainda sem definição)
+Nome do jogo: Mermaid Dress Up
 
 Gênero: Vestir, simulação casual e personalização de personagens
 
@@ -15,19 +15,14 @@ Engine: Unity
 
 **Conceito do jogo**
 
-O jogador terá acesso a um personagem 3D que poderá ser personalizado por meio da seleção de diferentes peças de roupa, calçados e acessórios.
+É um jogo casual de vestir em 2D no qual o jogador pode personalizar uma personagem sereia, escolhendo entre diferentes cores de caudas, penteados e roupas. O objetivo é criar combinações variadas, explorando cores e estilos em uma experiência criativa e divertida ambientada no universo mágico das sereias.
 
 
 **Público-alvo**
 
-O jogo é direcionado a adolescentes e adultos que gostam de moda, personalização de personagens e cozy games. 
-
-**Estilo visual e direção de arte**
+O jogo é direcionado a crianças e adolescentes que gostam de moda, personalização de personagens e cozy games. 
 
 
-A direção de arte combinará formas suaves, cores harmoniosas e iluminação delicada para criar uma experiência visual acolhedora. As roupas e os acessórios poderão explorar estilos.
-
-A interface seguirá uma identidade visual fofa e moderna, com painéis organizados, ícones delicados e elementos gráficos inspirados em estrelas, corações e brilhos, sem comprometer a legibilidade.
 
 
 **Fluxo de telas:**
